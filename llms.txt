@@ -1,0 +1,19 @@
+# PG Party Rentals & Decor
+> Party and event venue (banquet hall) in Orange Park, Florida. Design preview by RGWebD.
+
+- Address: 1101 Blanding Blvd #106, Orange Park, FL 32065 (Blanding Square Shopping Center)
+- Phone: (904) 704-0530
+- Email: pgpartyrentals@comcast.net
+- Office and viewing hours: Tuesday to Friday 10 AM to 6 PM; closed Saturday to Monday. Events can be booked seven days a week.
+- Capacity: up to 125 guests
+- Google Business Profile: https://www.google.com/maps?cid=14372033548863514829 (4.8 stars, 36 reviews)
+- Services: venue rental (from $140/hr, 4 hr minimum, prices subject to change), all-inclusive décor packages, event rentals (tables, chairs, linens, specialty seating, dance floor, backdrops), planning, decorating, DJ and catering, off-site décor.
+
+## Pages
+- [Home](https://rgwebd.github.io/pg-party-rentals-fast-demo/index.html)
+- [Services](https://rgwebd.github.io/pg-party-rentals-fast-demo/services.html)
+- [About](https://rgwebd.github.io/pg-party-rentals-fast-demo/about.html)
+- [Gallery](https://rgwebd.github.io/pg-party-rentals-fast-demo/gallery.html)
+- [Reviews](https://rgwebd.github.io/pg-party-rentals-fast-demo/reviews.html)
+- [FAQ](https://rgwebd.github.io/pg-party-rentals-fast-demo/faq.html)
+- [Contact](https://rgwebd.github.io/pg-party-rentals-fast-demo/contact.html)

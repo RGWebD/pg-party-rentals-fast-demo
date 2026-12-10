@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Design preview. Sitemap: https://rgwebd.github.io/pg-party-rentals-fast-demo/sitemap.xml
